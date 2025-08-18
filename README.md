@@ -8,9 +8,10 @@
 
 <!-- ===================== ABOUT ===================== -->
 <h2 align="center">About Me</h2>
-<p align="center">
-  I build practical full-stack and Web3 apps. I like clean UIs, strong tests, and deploying to real users.
-  Exploring DeFi protocols, smart contracts, and security challenges.
+<p>
+Full Stack Blockchain Developer actively learning Solidity, JavaScript, React, and Hardhat through hands-on projects and continuous self-study. Eager to apply technical skills in decentralized application (dApp) development roles, particularly within the DeFi space. Actively seeking opportunities to contribute creativity, security-first thinking, and scalable blockchain solutions.
+
+I studied Exercise Science but transitioned into tech through self-learning and boot camps. At Metana, I gained hands-on experience in Web3 development and built several projects—from smart wardrobe apps to ERC1155-based token forging platforms—bridging my front-end and smart contract skills.
 </p>
 
 <!-- ===================== SKILLS ===================== -->
