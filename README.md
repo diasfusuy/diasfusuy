@@ -1,7 +1,7 @@
 <!-- ===================== HERO ===================== -->
 <h1 align="center">Hey, I'm Yusuf 👋</h1>
 <p align="center">
-  Full-stack & Web3 Developer — Solidity • TypeScript • React • Node
+  Blockchain Developer & Smart Contract Security Researcher — Solidity • TypeScript • DeFi • Auditing
 </p>
 
 <hr>
@@ -9,21 +9,26 @@
 <!-- ===================== ABOUT ===================== -->
 <h2 align="center">About Me</h2>
 <p>
-Full Stack Blockchain Developer actively learning Solidity, JavaScript, React, and Hardhat through hands-on projects and continuous self-study. Eager to apply technical skills in decentralized application (dApp) development roles, particularly within the DeFi space. Actively seeking opportunities to contribute creativity, security-first thinking, and scalable blockchain solutions.
+Blockchain Developer with hands-on experience building and securing DeFi protocols. I specialize in Solidity smart contract development, with a growing focus on smart contract auditing and security research. I've built production-grade DeFi lending protocols with Chainlink integrations, multi-signature wallets, and ERC1155 token platforms, and I'm now applying that same depth to identifying vulnerabilities before they reach mainnet.
 
-I studied Exercise Science but transitioned into tech through self-learning and boot camps. At Metana, I gained hands-on experience in Web3 development and built several projects—from smart wardrobe apps to ERC1155-based token forging platforms—bridging my front-end and smart contract skills.
+I transitioned into blockchain from Exercise Science through self-study and intensive bootcamps. What started at Metana building full-stack dApps has evolved into a security-first approach to everything I ship, from architecture decisions to test coverage to manual audit reviews using industry-standard tooling from Pashov, OpenZeppelin, and Trail of Bits.
 </p>
 
 <!-- ===================== SKILLS ===================== -->
 <h2>Tech I Use</h2>
 <p>
   <img src="https://img.shields.io/badge/Solidity-363636?logo=solidity&logoColor=white" alt="Solidity">
-  <img src="https://img.shields.io/badge/JavaScript-3178C6?logo=javascript&logoColor=white" alt="JavaScript">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" alt="React">
   <img src="https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white" alt="Node.js">
   <img src="https://img.shields.io/badge/Hardhat-F7DF1E?logo=ethereum&logoColor=black" alt="Hardhat">
+  <img src="https://img.shields.io/badge/Foundry-000000?logo=ethereum&logoColor=white" alt="Foundry">
+  <img src="https://img.shields.io/badge/Ethers.js-2535A0?logo=ethereum&logoColor=white" alt="Ethers.js">
+  <img src="https://img.shields.io/badge/Web3.js-F16822?logo=web3dotjs&logoColor=white" alt="Web3.js">
+  <img src="https://img.shields.io/badge/Chainlink-375BD2?logo=chainlink&logoColor=white" alt="Chainlink">
   <img src="https://img.shields.io/badge/AWS-232F3E?logo=amazonaws&logoColor=white" alt="AWS">
+  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker">
 </p>
 
 <!-- ===================== PROJECTS (CARD GRID) ===================== -->
@@ -33,7 +38,7 @@ I studied Exercise Science but transitioned into tech through self-learning and 
   <tr>
     <td width="50%" valign="top">
       <h3>DeFi-Lending</h3>
-      <p>A decentralized lending protocol with deposit, borrow, and liquidation logic. Integrated Chainlink price feeds for dynamic collateral valuation.</p>
+      <p>A decentralized lending protocol with deposit, borrow, and liquidation logic. Integrated Chainlink price feeds for dynamic collateral valuation. Built with a security-first mindset — extensive test coverage and invariant checks throughout.</p>
       <p>
         <a href="https://github.com/diasfusuy/DeFi-Lending">
           <img src="https://img.shields.io/badge/Repo-View-111?style=for-the-badge&logo=github" alt="Repo">
@@ -43,7 +48,7 @@ I studied Exercise Science but transitioned into tech through self-learning and 
     </td>
     <td width="50%" valign="top">
       <h3>MultiSig-Wallet</h3>
-      <p>A secure multi-signature wallet requiring multiple owners’ approval before executing transactions.</p>
+      <p>A secure multi-signature wallet requiring M-of-N owner approval before executing transactions. Designed with common attack vectors in mind — reentrancy guards, strict access control, and full event logging.</p>
       <p>
         <a href="https://github.com/diasfusuy/MultiSig-Wallet">
           <img src="https://img.shields.io/badge/Repo-View-111?style=for-the-badge&logo=github" alt="Repo">
@@ -55,7 +60,7 @@ I studied Exercise Science but transitioned into tech through self-learning and 
   <tr>
     <td width="50%" valign="top">
       <h3>Erc1155-App</h3>
-      <p>A dApp for minting and forging ERC1155 tokens, built with Scaffold-ETH and custom UI integration.</p>
+      <p>A dApp for minting and forging ERC1155 tokens, built with Scaffold-ETH and custom UI integration. Explored multi-token standard edge cases and batch transfer security considerations.</p>
       <p>
         <a href="https://github.com/diasfusuy/Erc1155-App">
           <img src="https://img.shields.io/badge/Repo-View-111?style=for-the-badge&logo=github" alt="Repo">
@@ -77,7 +82,7 @@ I studied Exercise Science but transitioned into tech through self-learning and 
   <tr>
     <td width="50%" valign="top">
       <h3>Smart-Wardrobe-APP</h3>
-      <p>A smart wardrobe app that recommends outfits based on weather and user’s wardrobe inventory.</p>
+      <p>A smart wardrobe app that recommends outfits based on weather and user's wardrobe inventory.</p>
       <p>
         <a href="https://github.com/diasfusuy/Smart-Wardrobe-APP">
           <img src="https://img.shields.io/badge/Repo-View-111?style=for-the-badge&logo=github" alt="Repo">
@@ -106,15 +111,17 @@ I studied Exercise Science but transitioned into tech through self-learning and 
   <summary><b>More about me</b></summary>
   <br>
   <ul>
-    <li>🌱 Currently exploring DeFi protocols & audits</li>
-    <li>🧪 TDD mindset: Foundry/Hardhat, coverage, reproducible builds</li>
-    <li>🎯 Open to collaboration on Web3 tooling</li>
+    <li>🔐 Actively building a smart contract auditing toolkit using Pashov, OpenZeppelin & Trail of Bits methodologies</li>
+    <li>🧪 TDD mindset: Foundry & Hardhat, high coverage targets, reproducible builds</li>
+    <li>🔗 Experience integrating Chainlink oracles in live DeFi protocols</li>
+    <li>🐳 Comfortable with Docker and AWS for deployment and infrastructure</li>
+    <li>🎯 Open to collaboration on Web3 security tooling and DeFi protocols</li>
   </ul>
 </details>
 
 <!-- ===================== CONTACT ===================== -->
 <h2>Contact</h2>
 <p>
-  📫 Email: <a href="mailto:YOUR_EMAIL">diasfusuy4@gmail.com</a><br>
-  🔗 LinkedIn: <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">https://www.linkedin.com/in/yusufmssahin/</a>
+  📫 Email: <a href="mailto:diasfusuy4@gmail.com">diasfusuy4@gmail.com</a><br>
+  🔗 LinkedIn: <a href="https://www.linkedin.com/in/yusufmssahin/">linkedin.com/in/yusufmssahin</a>
 </p>
